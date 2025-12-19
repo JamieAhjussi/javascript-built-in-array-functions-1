@@ -8,10 +8,13 @@ const todos = [
 
 function getCompletedTodo(todos) {
   // Start coding here
+  return todos
+    .filter((todo) => todo.completed === true)
+    .map((todo) => todo.topic);
 }
 
-getCompletedTodo(todos);
-
+let todoListTrue = getCompletedTodo(todos);
+console.log(todoListTrue);
 /* 
 	Output:
 	[
